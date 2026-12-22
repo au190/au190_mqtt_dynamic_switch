@@ -1,0 +1,27 @@
+# Describes the format for available switch services
+
+au190:
+  name: au190 Command
+  description: Execute au190 command (save config, or request info).
+  target:
+    entity:
+      integration: au190_integration
+      domain:
+        - switch
+        - light
+  fields:
+    fc:
+      name: Function Code
+      description: "1 = Reserved, 2 = Save au190 data, 3 = Request device info."
+      required: true
+      example: 3
+      selector:
+        number:
+          min: 1
+          max: 3
+    au190:
+      name: au190 Data
+      description: Configuration object to save when fc is 2.
+      required: false
+      selector:
+        object:

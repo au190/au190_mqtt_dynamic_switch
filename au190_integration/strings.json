@@ -1,0 +1,16 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "mqtt_confirm": {
+        "title": "Add Au190 MQTT Device",
+        "description": "Do you want to add the discovered **{name}** device?"
+      }
+    },
+    "abort": {
+      "already_configured": "This device is already configured.",
+      "invalid_discovery_info": "Invalid MQTT discovery payload.",
+      "yaml_or_discovery_only": "This integration can only be configured via configuration.yaml or MQTT discovery."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "domain": "au190_integration",
+  "name": "au190 MQTT Integration",
+  "codeowners": ["@au190"],
+  "config_flow": true,
+  "dependencies": ["mqtt"],
+  "documentation": "https://github.com/au190/",
+  "iot_class": "local_push",
+  "mqtt": [
+    "au190/switch/+/config",
+    "au190/light/+/config"
+  ],
+  "version": "1.0.0"
+}
